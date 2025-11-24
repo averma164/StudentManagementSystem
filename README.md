@@ -44,40 +44,41 @@ A comprehensive Java-based Student Management System with console interface supp
 ## Project Structure
 
 StudentManagementSystem/
-├── src/
-│   ├── models/
-│   │   ├── User.java (Abstract base class)
-│   │   ├── Student.java
-│   │   ├── Admin.java
-│   │   ├── Course.java
-│   │   └── Grade.java
-│   ├── services/
-│   │   ├── AuthenticationService.java
-│   │   ├── StudentService.java
-│   │   ├── CourseService.java
-│   │   └── GradeService.java
-│   ├── database/
-│   │   └── FileHandler.java
-│   ├── utils/
-│   │   ├── Constants.java
-│   │   ├── ValidationUtils.java
-│   │   └── ConsoleUtils.java
-│   ├── exceptions/
-│   │   ├── StudentNotFoundException.java
-│   │   ├── InvalidGradeException.java
-│   │   ├── CourseFullException.java
-│   │   └── InvalidCredentialsException.java
-│   └── main/
-│       └── MainApplication.java
-├── data/ (created automatically)
-│   ├── students.dat
-│   ├── courses.dat
-│   ├── grades.dat
-│   └── admins.dat
-└── README.md
+├── src/\
+│   ├── models/\
+│   │   ├── User.java (Abstract base class)\
+│   │   ├── Student.java\
+│   │   ├── Admin.java\
+│   │   ├── Course.java\
+│   │   └── Grade.java\
+│   ├── services/\
+│   │   ├── AuthenticationService.java\
+│   │   ├── StudentService.java\
+│   │   ├── CourseService.java\
+│   │   └── GradeService.java\
+│   ├── database/\
+│   │   └── FileHandler.java\
+│   ├── utils/\
+│   │   ├── Constants.java\
+│   │   ├── ValidationUtils.java\
+│   │   └── ConsoleUtils.java\
+│   ├── exceptions/\
+│   │   ├── StudentNotFoundException.java\
+│   │   ├── InvalidGradeException.java\
+│   │   ├── CourseFullException.java\
+│   │   └── InvalidCredentialsException.java\
+│   └── main/\
+│       └── MainApplication.java\
+├── data/ (created automatically)\
+│   ├── students.dat\
+│   ├── courses.dat\
+│   ├── grades.dat\
+│   └── admins.dat\
+└── README.md\
 
 ## How to Run
 
 1. Compile all Java files:
    ```bash
+
    javac -d bin src/**/*.java
